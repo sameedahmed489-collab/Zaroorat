@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1097635867214",
+    "project_id": "zaroorat-18d28",
+    "storage_bucket": "zaroorat-18d28.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1097635867214:android:73506c7555a07eec8eb11f",
+        "android_client_info": {
+          "package_name": "com.zaroorat.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1097635867214-rlekqshuc140v47ah4s2r6uhmqvbbqun.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.zaroorat.app",
+            "certificate_hash": "732f452309bc0d027ad2b3339aede4caeae4a1f0"
+          }
+        },
+        {
+          "client_id": "1097635867214-7vlhl8ibmcismkboe08atuq96paaqfu2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoCUTpEc5W7YalU44lgW3uRkRRvwMxhno"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1097635867214-7vlhl8ibmcismkboe08atuq96paaqfu2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
